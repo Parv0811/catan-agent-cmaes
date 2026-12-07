@@ -1,0 +1,74 @@
+{
+  "win_rate": 0.65,
+  "phases": [
+    {
+      "params": {
+        "public_vps": 513473218265635.9,
+        "production": 96047973.60146923,
+        "enemy_production": -179215231.6409343,
+        "num_tiles": 1.0126810508780497,
+        "reachable_production_0": 0.0,
+        "reachable_production_1": 10124.384911576613,
+        "buildable_nodes": 829.5892955246278,
+        "longest_road": 15.878948037621875,
+        "hand_synergy": 92.78711621131308,
+        "hand_resources": 1.1590635780125234,
+        "discard_penalty": -6.097022465789764,
+        "hand_devs": 12.30424579908307,
+        "army_size": 8.818437981214178
+      },
+      "lambda": 0.5943187686211505
+    },
+    {
+      "params": {
+        "public_vps": 169031731747802.72,
+        "production": 47114788.918067165,
+        "enemy_production": -41926728.43815301,
+        "num_tiles": 1.9542448895565652,
+        "reachable_production_0": 0.0,
+        "reachable_production_1": 14278.182475993088,
+        "buildable_nodes": 1019.9377428211607,
+        "longest_road": 10.988060807865834,
+        "hand_synergy": 101.19996530162581,
+        "hand_resources": 0.6877617881976363,
+        "discard_penalty": -8.16961896901849,
+        "hand_devs": 14.673158603509782,
+        "army_size": 13.506644521747777
+      },
+      "lambda": 1.2907160940508615
+    },
+    {
+      "params": {
+        "public_vps": 358930969333725.7,
+        "production": 80148369.9358788,
+        "enemy_production": -79436959.5141325,
+        "num_tiles": 1.2859058758188742,
+        "reachable_production_0": 0.0,
+        "reachable_production_1": 5693.033249460694,
+        "buildable_nodes": 784.048745702727,
+        "longest_road": 14.497444523092025,
+        "hand_synergy": 50.43766053646252,
+        "hand_resources": 0.29828392382273583,
+        "discard_penalty": -3.6951107983649294,
+        "hand_devs": 7.711560753873378,
+        "army_size": 14.014382896585033
+      },
+      "lambda": 1.2230819005753637
+    }
+  ],
+  "param_keys": [
+    "public_vps",
+    "production",
+    "enemy_production",
+    "num_tiles",
+    "reachable_production_0",
+    "reachable_production_1",
+    "buildable_nodes",
+    "longest_road",
+    "hand_synergy",
+    "hand_resources",
+    "discard_penalty",
+    "hand_devs",
+    "army_size"
+  ]
+}

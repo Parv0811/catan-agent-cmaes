@@ -1,0 +1,10 @@
+A = my_agent/agent.py  (weights.json removed -> hand-set phase weights)
+B = examples/f_agent.py
+A win rate          0.5050 +-0.0490   (202/400)
+A mean CPU / game      216.3 ms   (limit 300 ms + 12.5 ms per decision, at most 1500 ms)
+A worst CPU / game     540.0 ms
+A games over budget        0      (random moves played after the limit: 0)
+A errors                   0      illegal index or exception, of 21921 decisions
+A timeouts/crashes    0 / 0     (a silent agent is killed after 3 s)
+A load time             0.00 s    (limit 60 s)
+wall clock             196.2 s

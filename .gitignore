@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.DS_Store
+__MACOSX/
+submissions/
+# pycma writes its logs here by default when re-training
+outcmaes/
